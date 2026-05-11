@@ -1,0 +1,152 @@
+[
+  {
+    "id": "n01",
+    "createdAt": "2026-03-17T08:20:00-04:00",
+    "theme": "product",
+    "text": "The whole bet is that retrieval gets better with more notes, not worse. Most note tools get worse — graveyard problem, you stop trusting it after the 200th note. We have to make the 1000th note feel more valuable than the first."
+  },
+  {
+    "id": "n02",
+    "createdAt": "2026-03-19T10:30:00-04:00",
+    "theme": "hiring",
+    "text": "First engineering hire matters more than the next ten combined. The right person sets the bar for everyone after. I'd rather wait three months than hire mediocre into seat one."
+  },
+  {
+    "id": "n03",
+    "createdAt": "2026-03-22T09:14:00-04:00",
+    "theme": "pricing",
+    "text": "Been thinking about what we should actually charge for the higher tier. I am tempted to just match what everyone else does. Twenty bucks a month or whatever. But if the value really is a second brain, why would we anchor to a notes app?"
+  },
+  {
+    "id": "n04",
+    "createdAt": "2026-03-23T14:10:00-04:00",
+    "theme": "product",
+    "text": "Capture has to be sub-second from the lock screen. Not 'open the app fast' — the recording starts before the screen even unlocks. Anything else and we're just another notes app with a microphone bolted on."
+  },
+  {
+    "id": "n05",
+    "createdAt": "2026-03-25T16:08:00-04:00",
+    "theme": "hiring",
+    "text": "What I want in the first engineer: ships, shows taste, can disagree with me without flinching. The third part is the hardest to test for in interviews. Most people fold when the founder pushes back, even when they're right."
+  },
+  {
+    "id": "n06",
+    "createdAt": "2026-03-29T07:42:00-04:00",
+    "theme": "pricing",
+    "text": "The per-seat trap is real. The moment we go per-seat, every team becomes a procurement conversation and we're dead in the water. I think we need to charge per workspace and just eat the small teams that abuse it."
+  },
+  {
+    "id": "n07",
+    "createdAt": "2026-03-30T10:45:00-04:00",
+    "theme": "product",
+    "text": "Document emergence is the magic. Five voice memos about the same topic over three weeks should auto-stitch into one document. The user never had to file anything. That's the moment people tell their friends about."
+  },
+  {
+    "id": "n08",
+    "createdAt": "2026-04-02T09:00:00-04:00",
+    "theme": "hiring",
+    "text": "Design problem: we don't have a designer and won't for a while. Either I learn enough to not embarrass us, or we bring in a contractor for the v1 visual system. Leaning toward the former, knowing it'll slow us down."
+  },
+  {
+    "id": "n09",
+    "createdAt": "2026-04-03T23:15:00-04:00",
+    "theme": "personal",
+    "text": "Got a migraine again. Third one this month. The pattern is screen time plus caffeine plus skipped meals. Need to actually track it instead of just complaining about it on bad days."
+  },
+  {
+    "id": "n10",
+    "createdAt": "2026-04-05T18:33:00-04:00",
+    "theme": "pricing",
+    "text": "What if monetization just doesn't gate the core capture loop? Make recording free forever, charge for retrieval at scale. The thousandth note is where the value lives anyway, and that's also where switching cost is highest."
+  },
+  {
+    "id": "n11",
+    "createdAt": "2026-04-06T17:18:00-04:00",
+    "theme": "product",
+    "text": "The wow moment in user testing has to be: 'how did it find that, I never used that word.' Semantic search dressed up properly. Without that moment we have no story to tell investors or users."
+  },
+  {
+    "id": "n12",
+    "createdAt": "2026-04-08T19:50:00-04:00",
+    "theme": "hiring",
+    "text": "Founding equity math is so political. If someone joins at month four, are they founding? Are they a five-percent hire? The answer changes the whole conversation, including what kind of person says yes."
+  },
+  {
+    "id": "n13",
+    "createdAt": "2026-04-09T07:55:00-04:00",
+    "theme": "personal",
+    "text": "Reading The Mom Test for the third time. The thing I keep missing is that compliments are the most dangerous data. People want to be nice to founders, especially friends, and we treat that warmth as signal."
+  },
+  {
+    "id": "n14",
+    "createdAt": "2026-04-10T11:20:00-04:00",
+    "theme": "pricing",
+    "text": "Willingness to pay for a personal tool is the hardest thing in software. Most people will pay ten bucks a month without thinking and refuse thirty even if it saves them an hour a day. The anchor matters way more than ROI."
+  },
+  {
+    "id": "n15",
+    "createdAt": "2026-04-12T09:33:00-04:00",
+    "theme": "product",
+    "text": "Should we even build a search UI? Or just have an Ask box and call it done. People don't search, they ask questions in their head. The list-of-results paradigm is a 2010 web thing we inherited without thinking."
+  },
+  {
+    "id": "n16",
+    "createdAt": "2026-04-14T13:22:00-04:00",
+    "theme": "hiring",
+    "text": "How I read interview signal now: how someone talks about their last project tells you almost everything. Specificity is the proxy for taste. Vague answers about scope and tradeoffs, that's a hard pass for me."
+  },
+  {
+    "id": "n17",
+    "createdAt": "2026-04-15T08:55:00-04:00",
+    "theme": "pricing",
+    "text": "Pricing experiment idea: free tier capped at one hundred notes. If retrieval is the real lock-in, you don't feel the pain until you're already invested. By note one hundred you literally cannot switch without losing your second brain."
+  },
+  {
+    "id": "n18",
+    "createdAt": "2026-04-16T06:30:00-04:00",
+    "theme": "personal",
+    "text": "Long walk this morning thinking about competitive moats. Distribution is hard, brand is hard, but a personal corpus that compounds with use — that's the kind of moat you can't paper over with a marketing budget."
+  },
+  {
+    "id": "n19",
+    "createdAt": "2026-04-18T11:05:00-04:00",
+    "theme": "product",
+    "text": "Proactive resurfacing is the long-term moat. The system tells you what you said three weeks ago, right when it's relevant again. Nobody else can do this for you because nobody else has your corpus."
+  },
+  {
+    "id": "n20",
+    "createdAt": "2026-04-19T21:35:00-04:00",
+    "theme": "hiring",
+    "text": "Reference calls are eighty percent of the decision for me. Resumes lie, interviews can be gamed, but the third reference — the one they didn't put on the list — that one always knows the truth."
+  },
+  {
+    "id": "n21",
+    "createdAt": "2026-04-21T22:11:00-04:00",
+    "theme": "pricing",
+    "text": "Maybe we don't even publish a price for the first year. Closed beta, hand-pick users, learn willingness to pay from actual conversations. Pricing pages are conversion-killers when nobody knows what the product is yet."
+  },
+  {
+    "id": "n22",
+    "createdAt": "2026-04-22T19:20:00-04:00",
+    "theme": "personal",
+    "text": "The Bay is overrated for thinking right now. Too many people doing the same thing, optimizing the same metrics, reading the same essays. The interesting product ideas come from places where the constraints are different."
+  },
+  {
+    "id": "n23",
+    "createdAt": "2026-04-24T20:40:00-04:00",
+    "theme": "product",
+    "text": "We are not a transcription product. Transcription is necessary, not sufficient. The day we stop being clear about that internally is the day the roadmap drifts toward 'better Otter' and we lose the actual fight."
+  },
+  {
+    "id": "n24",
+    "createdAt": "2026-04-25T15:10:00-04:00",
+    "theme": "hiring",
+    "text": "First hire's comp is going to depend a lot on what we end up charging users. If we land the per-workspace move and average revenue per account goes north of forty bucks, we can pay competitively. If we get stuck at fifteen we can't."
+  },
+  {
+    "id": "n25",
+    "createdAt": "2026-04-26T14:45:00-04:00",
+    "theme": "pricing",
+    "text": "Talked to David about pricing. He thinks fifteen a month with usage-based on top is the right shape. I think usage-based confuses people for a tool they touch every day. Counter-argument noted but not buying it yet."
+  }
+]
